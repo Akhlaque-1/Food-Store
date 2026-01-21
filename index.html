@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Store</title>
+  <link href="css/style.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="bg-orange-500 text-white p-4 flex justify-between">
+    <a href="index.html" class="font-bold text-2xl">FoodStore</a>
+    <ul class="flex gap-4">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-[url('../assets/food2.avif')] h-96 bg-cover flex flex-col justify-center items-center text-white">
+    <h1 class="text-5xl font-bold">Fresh & Tasty Food</h1>
+    <p class="mt-4 text-xl">Delivered Fast at Your Doorstep</p>
+    <a href="menu.html" class="mt-4 px-6 py-2 bg-yellow-400 text-black rounded">Order Now</a>
+  </section>
+
+  <!-- Featured -->
+  <section class="p-10">
+    <h2 class="text-3xl font-bold text-center mb-6">Featured Foods</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <!-- Example food card -->
+      <div class="bg-white shadow-lg rounded overflow-hidden">
+        <img src="assets/piza.jpg" alt="Pizza" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">Cheese Pizza</h3>
+          <p>Rs 500</p>
+          <a href="product.html" class="mt-2 inline-block px-4 py-2 bg-orange-500 text-white rounded">View Details</a>
+        </div>
+      </div>
+         <div class="bg-white shadow-lg rounded overflow-hidden">
+        <img src="assets/biryani.jfif" alt="Pizza" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">biryani</h3>
+          <p>Rs 450</p>
+          <a href="product.html" class="mt-2 inline-block px-4 py-2 bg-orange-500 text-white rounded">View Details</a>
+        </div>
+      </div>
+
+          <div class="bg-white shadow-lg rounded overflow-hidden">
+        <img src="assets/chicken.jpg" alt="Pizza" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">Chicken</h3>
+          <p>Rs 700</p>
+          <a href="product.html" class="mt-2 inline-block px-4 py-2 bg-orange-500 text-white rounded">View Details</a>
+        </div>
+      </div>
+
+         <div class="bg-white shadow-lg rounded overflow-hidden">
+        <img src="assets/juices.webp" alt="Pizza" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">Juices</h3>
+          <p>Rs 250</p>
+          <a href="product.html" class="mt-2 inline-block px-4 py-2 bg-orange-500 text-white rounded">View Details</a>
+        </div>
+      </div>
+
+         <div class="bg-white shadow-lg rounded overflow-hidden">
+        <img src="assets/butter.jpg" alt="Pizza" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">butter</h3>
+          <p>Rs 1000</p>
+          <a href="product.html" class="mt-2 inline-block px-4 py-2 bg-orange-500 text-white rounded">View Details</a>
+        </div>
+      </div>
+
+         <div class="bg-white shadow-lg rounded overflow-hidden">
+        <img src="assets/colddrinks.webp" alt="Pizza" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-xl">Colddrinks</h3>
+          <p>Rs 200</p>
+          <a href="product.html" class="mt-2 inline-block px-4 py-2 bg-orange-500 text-white rounded">View Details</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-gray-800 text-white text-center p-4 mt-10">
+    <p>&copy; 2026 FoodStore. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

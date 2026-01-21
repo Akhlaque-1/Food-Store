@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login | Signup</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white shadow-xl rounded-xl p-8 w-full max-w-md">
+    
+    <h2 class="text-3xl font-bold text-center text-orange-500 mb-6">
+      Food Store
+    </h2>
+
+    <!-- Email -->
+    <input
+      type="email"
+      id="email"
+      placeholder="Email"
+      class="w-full mb-3 px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400"
+    />
+
+    <!-- Password -->
+    <input
+      type="password"
+      id="password"
+      placeholder="Password"
+      class="w-full mb-4 px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-400"
+    />
+
+    <!-- Buttons -->
+    <button
+      onclick="registerUser()"
+      class="w-full bg-orange-500 hover:bg-orange-400 text-white py-2 rounded mb-3"
+    >
+      Sign Up
+    </button>
+
+    <button
+      onclick="loginUser()"
+      class="w-full bg-gray-800 hover:bg-gray-700 text-white py-2 rounded"
+    >
+      Login
+    </button>
+
+    <p class="text-center text-sm text-gray-500 mt-4">
+      Secure login powered by Firebase
+    </p>
+  </div>
+
+  <!-- JS -->
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>
