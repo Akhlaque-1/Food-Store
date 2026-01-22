@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Team</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Free CDN for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      color: #ff7043;
+      margin-bottom: 60px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 50px;
+    }
+
+    .team-card {
+      background: white;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+      padding: 100px 20px 50px 20px;
+      position: relative;
+    }
+
+    .team-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    }
+
+    .team-card img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-top: -90px;
+      border: 5px solid #ff7043;
+      background-color: #fff;
+    }
+
+    .team-card h3 {
+      margin: 20px 0 10px 0;
+      font-size: 1.6rem;
+      color: #333;
+    }
+
+    .team-card p.role {
+      font-size: 1.1rem;
+      color: #ff7043;
+      margin: 5px 0;
+      font-weight: 500;
+    }
+
+    .team-card p.bio {
+      font-size: 1rem;
+      color: #555;
+      margin: 15px 0 0 0;
+      line-height: 1.5;
+    }
+
+    .team-card .socials {
+      margin-top: 20px;
+    }
+
+    .team-card .socials a {
+      text-decoration: none;
+      margin: 0 12px;
+      color: #ff7043;
+      font-size: 1.5rem;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .team-card .socials a:hover {
+      color: #e65c3b;
+      transform: scale(1.2);
+    }
+
+    @media (max-width: 600px) {
+      h2 {
+        font-size: 2rem;
+      }
+      .team-card img {
+        width: 150px;
+        height: 150px;
+        margin-top: -75px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<section>
+  <h2>Meet the Creators</h2>
+  <div class="team-grid">
+    
+    <!-- Waqar Ali -->
+    <div class="team-card">
+      <img src="./assets/teamsPics/dev.jpg" alt="Waqar Ali">
+      <h3>Waqar Ali</h3>
+      <p class="role">Frontend & Backend Developer</p>
+      <p class="bio">
+        Waqar is a full-stack developer who designed and implemented the website's frontend and backend, 
+        ensuring smooth functionality, responsive design, and robust performance.
+      </p>
+      <div class="socials">
+        <a href="https://github.com/Waqar-5" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/waqar" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <!-- Akhlaque -->
+    <div class="team-card">
+      <img src="https://via.placeholder.com/300?text=Akhlaque" alt="Akhlaque">
+      <h3>Akhlaque</h3>
+      <p class="role">UI/UX Designer</p>
+      <p class="bio">
+        Akhlaque crafted the website's UI/UX, focusing on intuitive navigation, appealing visual design, 
+        and enhancing overall user experience.
+      </p>
+      <div class="socials">
+        <a href="https://github.com/akhlaque" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/akhlaque" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
